@@ -52,6 +52,7 @@
         "Description[tr]": "Ağı DNS-SD hizmetleri için izler",
         "Description[ug]": "توردىكى DNS-SD مۇلازىمىتىنى كۆزىتىدۇ",
         "Description[uk]": "Спостереження за службами DNS-SD мережі",
+        "Description[uz]": "Tarmoqdagi DNS-SD xizmatlarini kuzatadi",
         "Description[zh_CN]": "监视网络中的 DNS-SD 服务",
         "Description[zh_TW]": "監控 DNS-SD 服務網路",
         "Name": "DNS-SD Service Discovery Monitor",
@@ -107,6 +108,7 @@
         "Name[tr]": "DNS-SD Hizmet Keşfi İzleyici",
         "Name[ug]": "DNS-SD مۇلازىمەت بايقىغۇچ كۆزەتكۈچى",
         "Name[uk]": "Спостереження за службами DNS-SD",
+        "Name[uz]": "DNS-SD xizmatlarini aniqlovçi kuzatuvçi",
         "Name[zh_CN]": "DNS-SD 服务发现监视程序",
         "Name[zh_TW]": "DNS-SD 服務發現監控器"
     },
