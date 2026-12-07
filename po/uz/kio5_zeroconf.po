@@ -1,0 +1,57 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kio5_zeroconf\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:51+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: dnssd.cpp:47
+#, kde-format
+msgid "FTP servers"
+msgstr "FTP serverlar"
+
+#: dnssd.cpp:49
+#, kde-format
+msgid "WebDAV remote directory"
+msgstr "Masofaviy WebDAV katalogi"
+
+#: dnssd.cpp:51
+#, kde-format
+msgid "WebDAVS remote directory"
+msgstr "Masofaviy WebDAVS katalogi"
+
+#: dnssd.cpp:53
+#, kde-format
+msgid "Remote disk (sftp)"
+msgstr "Masofaviy disk (sftp)"
+
+#: dnssd.cpp:55
+#, kde-format
+msgid "Remote disk (fish)"
+msgstr "Masofaviy disk (fish)"
+
+#: dnssd.cpp:56
+#, kde-format
+msgid "NFS remote directory"
+msgstr "Masofaviy NFS katalogi"
+
+#: dnssd.cpp:154
+#, kde-format
+msgid "The Zeroconf daemon (mdnsd) is not running."
+msgstr "Zeroconf demoni (mdnsd) işlamayapti."
+
+#: dnssd.cpp:156
+#, kde-format
+msgid "The KDNSSD library has been built without Zeroconf support."
+msgstr "KDNSSD kutubxonasi Zeroconf qöllab-quvvatlavisiz yiğilgan."
