@@ -1,24 +1,22 @@
-# translation of kio_zeroconf.po to Latvian
-# Copyright (C) YEAR This_file_is_part_of_KDE
-# This file is distributed under the same license as the PACKAGE package.
+# Latvian translation for kio-zeroconf.
+# This file is distributed under the same license as the kio-zeroconf package.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
 #
-# Maris Nartiss <maris.kde@gmail.com>, 2007.
-# Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2008.
 msgid ""
 msgstr ""
-"Project-Id-Version: kio_zeroconf\n"
+"Project-Id-Version: kio-zeroconf\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
-"PO-Revision-Date: 2008-05-09 15:56+0300\n"
-"Last-Translator: Viesturs Zarins <viesturs.zarins@mii.lu.lv>\n"
-"Language-Team: Latvian <locale@laka.lv>\n"
+"PO-Revision-Date: 2026-12-16 09:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: KBabel 1.11.4\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Poedit 3.10\n"
 
 #: dnssd.cpp:47
 #, kde-format
@@ -26,31 +24,29 @@ msgid "FTP servers"
 msgstr "FTP serveri"
 
 #: dnssd.cpp:49
-#, fuzzy, kde-format
-#| msgid "WebDav remote directory"
+#, kde-format
 msgid "WebDAV remote directory"
-msgstr "WebDav attālināta mape"
+msgstr "WebDAV attālā mape"
 
 #: dnssd.cpp:51
-#, fuzzy, kde-format
-#| msgid "WebDav remote directory"
+#, kde-format
 msgid "WebDAVS remote directory"
-msgstr "WebDav attālināta mape"
+msgstr "WebDAVS attālā mape"
 
 #: dnssd.cpp:53
 #, kde-format
 msgid "Remote disk (sftp)"
-msgstr "Attālināts disks (sftp)"
+msgstr "Attālais disks (sftp)"
 
 #: dnssd.cpp:55
 #, kde-format
 msgid "Remote disk (fish)"
-msgstr "Attālināts disks (fish)"
+msgstr "Attālais disks (fish)"
 
 #: dnssd.cpp:56
 #, kde-format
 msgid "NFS remote directory"
-msgstr "NFS attālināta mape"
+msgstr "NFS attālā mape"
 
 #: dnssd.cpp:154
 #, kde-format
@@ -58,13 +54,6 @@ msgid "The Zeroconf daemon (mdnsd) is not running."
 msgstr "Zeroconf dēmons (mdnsd) nedarbojas."
 
 #: dnssd.cpp:156
-#, fuzzy, kde-format
-#| msgid "KDE has been built without Zeroconf support."
+#, kde-format
 msgid "The KDNSSD library has been built without Zeroconf support."
-msgstr "KDE ir būvēts bez Zeroconf atbalsta."
-
-#~ msgid "Protocol name"
-#~ msgstr "Protokola nosaukums"
-
-#~ msgid "Socket name"
-#~ msgstr "Ligzdas nosaukums"
+msgstr "KDNSSD bibliotēka ir būvēta bez Zeroconf atbalsta."
