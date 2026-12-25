@@ -43,6 +43,10 @@
   <name xml:lang="ru">Поддержка протокола Zeroconf</name>
   <name xml:lang="sk">Podpora Zeroconf</name>
   <name xml:lang="sl">Podpora Zeroconf</name>
+  <name xml:lang="sr">Подршка за зироконф</name>
+  <name xml:lang="sr-Latn">Podrška za ZeroConf</name>
+  <name xml:lang="sr-ijekavian">Подршка за зироконф</name>
+  <name xml:lang="sr-ijekavianlatin">Podrška za ZeroConf</name>
   <name xml:lang="sv">Stöd för Zeroconf</name>
   <name xml:lang="tr">Zeroconf Desteği</name>
   <name xml:lang="ug">Zeroconf قوللاش</name>
@@ -87,6 +91,10 @@
   <summary xml:lang="ru">Просмотр служб локальной сети в разделе «Сеть» диспетчера файлов Dolphin</summary>
   <summary xml:lang="sk">Prehliadať sieťové služby v stránke Dolphina Siete</summary>
   <summary xml:lang="sl">Brskaj po lokalnih omrežnih storitvah v Dolphinu na strani omrežja</summary>
+  <summary xml:lang="sr">Прегледајте сервисе локалне мреже на страници „Мрежа“ у Делфину</summary>
+  <summary xml:lang="sr-Latn">Pregledajte servise lokalne mreže na stranici „Mreža“ u Dolphinu</summary>
+  <summary xml:lang="sr-ijekavian">Прегледајте сервисе локалне мреже на страници „Мрежа“ у Делфину</summary>
+  <summary xml:lang="sr-ijekavianlatin">Pregledajte servise lokalne mreže na stranici „Mreža“ u Dolphinu</summary>
   <summary xml:lang="sv">Bläddra i lokala nätverkstjänster på Dolphins nätverkssida</summary>
   <summary xml:lang="tr">Dolphin’in Ağ sayfasında yerel ağ hizmetlerine göz atın</summary>
   <summary xml:lang="uk">Навігація службами локальної мережі на сторінці мереж Dolphin</summary>
@@ -131,6 +139,10 @@
     <p xml:lang="ru">Поддержка протокола Zeroconf позволяет использовать страницу «Сеть» диспетчера файлов Dolphin для просмотра доступных в  локальной сети служб, использующих для аннонсирования различные реализации протокола DNSSD (Avahi, Bonjur и прочие).</p>
     <p xml:lang="sk">Pridá položku na stránku siete v Dolphin, na zobrazenie miestnych služieb, ako sú tlačiarne, ktoré sa propagujú sami s DNSSD (nazývané Avahi alebo Bonjour podľa iných projektov).</p>
     <p xml:lang="sl">Doda vnos na strani Dolphin's omrežje, da prikaže lokalne storitve, kot so tiskalniki, ki se oglašujejo z DNSSD (imenovani tudi Avahi ali Bonjour pri drugih projektih).</p>
+    <p xml:lang="sr">Додаје унос на страницу „Мрежа“ у Делфину, који приказује локалне сервисе, попут штампача, који се сами објављују преко ДНССД‑а (у другим пројектима познатог као Авахи или Бонжур).</p>
+    <p xml:lang="sr-Latn">Dodaje unos na stranicu „Mreža“ u Dolphinu, koji prikazuje lokalne servise, poput štampača, koji se sami objavljuju preko DNSSD‑a (u drugim projektima poznatog kao Avahi ili Bonjour).</p>
+    <p xml:lang="sr-ijekavian">Додаје унос на страницу „Мрежа“ у Делфину, који приказује локалне сервисе, попут штампача, који се сами објављују преко ДНССД‑а (у другим пројектима познатог као Авахи или Бонжур).</p>
+    <p xml:lang="sr-ijekavianlatin">Dodaje unos na stranicu „Mreža“ u Dolphinu, koji prikazuje lokalne servise, poput štampača, koji se sami objavljuju preko DNSSD‑a (u drugim projektima poznatog kao Avahi ili Bonjour).</p>
     <p xml:lang="sv">Lägger till en post på Dolphins nätverkssida för att visa lokala tjänster såsom skrivare, som tillkännager sig med DNSSD (kallat Avahi eller Bonjour av andra projekt).</p>
     <p xml:lang="tr">Dolphin’in Ağ sayfasına yerel hizmetleri göstermek için bir girdi ekler; örneğin özünü DNSSD ile tanıtan yazıcılar gibi (diğer projeler tarafından Avahi veya Bonjour olarak adlandırılırlar).</p>
     <p xml:lang="uk">Додає на сторінку «Мережа» Dolphin пункт для показу служб локальної мережі, зокрема принтерів, які повідомляють про себе за допомогою DNSSD (системи, яка має назву Avahi або Bonjour у інших проєктах).</p>
