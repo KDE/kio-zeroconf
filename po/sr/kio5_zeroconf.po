@@ -1,13 +1,14 @@
 # Translation of kio5_zeroconf.po into Serbian.
 # Chusslove Illich <caslav.ilic@gmx.net>, 2005, 2009, 2017.
 # Slobodan Simic <slsimic@gmail.com>, 2005, 2008, 2009.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: kio5_zeroconf\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
-"PO-Revision-Date: 2017-09-03 11:58+0200\n"
-"Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>\n"
+"PO-Revision-Date: 2026-12-24 10:00+0100\n"
+"Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr\n"
 "MIME-Version: 1.0\n"
@@ -26,16 +27,14 @@ msgid "FTP servers"
 msgstr "ФТП сервери"
 
 #: dnssd.cpp:49
-#, fuzzy, kde-format
-#| msgid "WebDav remote directory"
+#, kde-format
 msgid "WebDAV remote directory"
 msgstr "Удаљена вебДАВ фасцикла"
 
 #: dnssd.cpp:51
-#, fuzzy, kde-format
-#| msgid "WebDav remote directory"
+#, kde-format
 msgid "WebDAVS remote directory"
-msgstr "Удаљена вебДАВ фасцикла"
+msgstr "Удаљена вебДАВс фасцикла"
 
 #: dnssd.cpp:53
 #, kde-format
